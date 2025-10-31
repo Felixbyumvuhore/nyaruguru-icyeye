@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nyaruguru District - The Sacred Heart of Rwanda's Nature</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-new.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-mountain"></i>
+                <span>visit nyaruguru</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link" onclick="navigateTo('home')">Home</a></li>
+                <li class="dropdown">
+                    <a href="#visit" class="nav-link">Visit <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a onclick="navigateTo('kibeho')">Kibeho Pilgrimage</a></li>
+                        <li><a onclick="navigateTo('nyungwe')">Nyungwe National Park</a></li>
+                        <li><a onclick="navigateTo('agritourism')">Agri-Tourism</a></li>
+                        <li><a onclick="navigateTo('hospitality')">Hotels & Restaurants</a></li>
+                        <li><a onclick="navigateTo('tea-industry')">Tea Industry</a></li>
+                        <li><a onclick="navigateTo('plan-trip')">Plan Your Trip</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#invest" class="nav-link">Invest <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a onclick="navigateTo('why-invest')">Why Invest</a></li>
+                        <li><a onclick="navigateTo('opportunities')">Opportunities</a></li>
+                        <li><a onclick="navigateTo('how-invest')">How to Invest</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#government" class="nav-link">Government <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a onclick="navigateTo('leadership')">Leadership</a></li>
+                        <li><a onclick="navigateTo('services')">Services</a></li>
+                        <li><a onclick="navigateTo('news')">News</a></li>
+                        <li><a onclick="navigateTo('documents')">Documents</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#development" class="nav-link">Development <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a onclick="navigateTo('education')">Education</a></li>
+                        <li><a onclick="navigateTo('healthcare')">Healthcare</a></li>
+                    </ul>
+                </li>
+                <li><a href="#about" class="nav-link" onclick="navigateTo('about')">About</a></li>
+                <li><a href="#contact" class="nav-link" onclick="navigateTo('contact')">Contact</a></li>
+                <li class="language-switcher">
+                    <select id="languageSelect" onchange="switchLanguage(this.value)">
+                        <option value="en">EN</option>
+                        <option value="rw">RW</option>
+                        <option value="fr">FR</option>
+                    </select>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="mainContent">
+        <!-- HOME PAGE -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">Nyaruguru: <span data-i18n="hero_title">The Sacred Heart of Rwanda's Nature</span></h1>
+                    <p class="hero-subtitle" data-i18n="hero_subtitle">Discover Spiritual Pilgrimage, Natural Wonders & Investment Opportunities</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="navigateTo('kibeho')"><i class="fas fa-church"></i> <span data-i18n="btn_explore">Explore Tourism</span></button>
+                        <button class="btn btn-secondary" onclick="navigateTo('why-invest')"><i class="fas fa-chart-line"></i> <span data-i18n="btn_invest">Invest Now</span></button>
+                        <button class="btn btn-outline" onclick="navigateTo('about')"><i class="fas fa-info-circle"></i> Learn More</button>
+                    </div>
+                </div>
+                <div class="hero-background">
+                    <div class="hero-image" data-bg="images/e9.jpg"></div>
+                    <div class="hero-overlay"></div>
+                </div>
+            </div>
+
+            <section class="pillars">
+                <div class="container">
+                    <h2 class="section-title" data-i18n="three_pillars">Three Pillars of Nyaruguru</h2>
+                    <div class="pillars-grid">
+                        <div class="pillar-card fade-in-up">
+                            <div class="pillar-icon"><i class="fas fa-cross"></i></div>
+                            <h3 data-i18n="pillar_spiritual">Spiritual Heritage</h3>
+                            <p data-i18n="pillar_spiritual_desc">Kibeho - Africa's only Vatican-approved Marian apparition site</p>
+                            <a href="#" onclick="navigateTo('kibeho')" class="pillar-link" data-i18n="learn_more">Learn More →</a>
+                        </div>
+                        <div class="pillar-card fade-in-up">
+                            <div class="pillar-icon"><i class="fas fa-leaf"></i></div>
+                            <h3 data-i18n="pillar_nature">Natural Wonders</h3>
+                            <p data-i18n="pillar_nature_desc">Nyungwe National Park with canopy walks and wildlife</p>
+                            <a href="#" onclick="navigateTo('nyungwe')" class="pillar-link" data-i18n="learn_more">Learn More →</a>
+                        </div>
+                        <div class="pillar-card fade-in-up">
+                            <div class="pillar-icon"><i class="fas fa-chart-line"></i></div>
+                            <h3 data-i18n="pillar_growth">Economic Growth</h3>
+                            <p data-i18n="pillar_growth_desc">Agriculture, hospitality, and infrastructure opportunities</p>
+                            <a href="#" onclick="navigateTo('invest')" class="pillar-link" data-i18n="learn_more">Learn More →</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="stats">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-card"><div class="stat-number">1</div><p data-i18n="stat_apparition">Vatican-Approved Apparition Site</p></div>
+                        <div class="stat-card"><div class="stat-number">1,000+</div><p data-i18n="stat_species">Species in Nyungwe</p></div>
+                        <div class="stat-card"><div class="stat-number">14</div><p data-i18n="stat_sectors">Administrative Sectors</p></div>
+                        <div class="stat-card"><div class="stat-number">50K+</div><p data-i18n="stat_population">Population</p></div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- KIBEHO PAGE -->
+        <section id="kibeho" class="page">
+            <div class="page-header">
+                <h1>Kibeho Pilgrimage</h1>
+                <p>Africa's Only Vatican-Approved Marian Apparition Site</p>
+            </div>
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>The Story of the Apparitions</h2>
+                        <p>Kibeho holds profound spiritual significance as the site of Marian apparitions that began in 1981. Three young visionaries reported encounters with the Virgin Mary, delivering messages of peace, prayer, and spiritual renewal. In 2001, the Vatican officially recognized these apparitions, making Kibeho the only Vatican-approved Marian apparition site in Africa.</p>
+                        <h3>Spiritual Significance</h3>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> Place of prayer and spiritual renewal</li>
+                            <li><i class="fas fa-check"></i> Messages of peace and reconciliation</li>
+                            <li><i class="fas fa-check"></i> Pilgrimage destination for Catholics worldwide</li>
+                            <li><i class="fas fa-check"></i> Symbol of African spirituality</li>
+                        </ul>
+                        <h3>Practical Information</h3>
+                        <div class="info-box">
+                            <h4><i class="fas fa-clock"></i> Mass Schedules</h4>
+                            <p>Daily Mass at 6:00 AM and 5:00 PM. Special services on Sundays and feast days.</p>
+                        </div>
+                        <div class="info-box">
+                            <h4><i class="fas fa-calendar"></i> Key Dates</h4>
+                            <p>August 15 (Assumption) and November 28 (Apparition Anniversary) are major pilgrimage dates.</p>
+                        </div>
+                    </div>
+                    <div class="content-image">
+                        <div class="image-placeholder" style="background: url('images/e9.jpg') center/cover no-repeat;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NYUNGWE PAGE -->
+        <section id="nyungwe" class="page">
+            <div class="page-header">
+                <h1>Nyungwe National Park</h1>
+                <p>Pristine Forest & Wildlife Adventures</p>
+            </div>
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>Explore Africa's Ancient Rainforest</h2>
+                        <p>Nyungwe National Park is one of Africa's oldest and most biodiverse rainforests. Spanning over 1,000 square kilometers, it offers breathtaking landscapes, rare wildlife, and unforgettable adventures.</p>
+                        <h3>Main Attractions</h3>
+                        <div class="attractions-list">
+                            <div class="attraction-item">
+                                <h4><i class="fas fa-bridge"></i> Canopy Walk</h4>
+                                <p>Experience the forest from 50 meters above ground on our thrilling canopy walkway.</p>
+                            </div>
+                            <div class="attraction-item">
+                                <h4><i class="fas fa-paw"></i> Chimpanzee Trekking</h4>
+                                <p>Trek through the forest to observe wild chimpanzees in their natural habitat.</p>
+                            </div>
+                            <div class="attraction-item">
+                                <h4><i class="fas fa-mountain"></i> Hiking Trails</h4>
+                                <p>Multiple trails ranging from easy walks to challenging mountain hikes.</p>
+                            </div>
+                            <div class="attraction-item">
+                                <h4><i class="fas fa-binoculars"></i> Birdwatching</h4>
+                                <p>Over 300 bird species make Nyungwe a paradise for bird enthusiasts.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-image">
+                        <div class="image-placeholder" data-bg="images/images (2).jfif"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AGRI-TOURISM PAGE -->
+        <section id="agritourism" class="page">
+            <div class="page-header">
+                <h1>Agri-Tourism</h1>
+                <p>Experience Rural Life & Plantation Tours</p>
+            </div>
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>Discover Nyaruguru's Agricultural Heritage</h2>
+                        <p>Nyaruguru is renowned for its high-quality tea and coffee plantations. Our agri-tourism experiences offer visitors a chance to learn about cultivation, processing, and tasting.</p>
+                        <h3>Experiences Available</h3>
+                        <div class="experience-cards">
+                            <div class="exp-card"><h4>Tea Plantation Tours</h4><p>Visit Mata Tea and other estates to learn about tea cultivation and processing.</p></div>
+                            <div class="exp-card"><h4>Coffee Tasting</h4><p>Sample premium Nyaruguru coffee and learn about the coffee-making process.</p></div>
+                            <div class="exp-card"><h4>Farm Stays</h4><p>Experience authentic rural life with local farming families.</p></div>
+                            <div class="exp-card"><h4>Workshops</h4><p>Hands-on workshops on farming techniques and sustainable agriculture.</p></div>
+                        </div>
+                    </div>
+                    <div class="content-image">
+                        <div class="image-placeholder" data-bg="images/images (4).jfif"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOSPITALITY PAGE -->
+        <section id="hospitality" class="page">
+            <div class="page-header">
+                <h1>Hospitality & Accommodation</h1>
+                <p>Best Hotels, Restaurants & Guest Houses</p>
+            </div>
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>World-Class Hospitality in Nyaruguru</h2>
+                        <p>Nyaruguru offers exceptional hospitality services to welcome pilgrims, tourists, and business visitors. From luxury hotels to cozy guesthouses, experience authentic Rwandan warmth and comfort.</p>
+                        
+                        <h3>Accommodation Options</h3>
+                        <div class="experience-cards">
+                            <div class="exp-card">
+                                <h4><i class="fas fa-hotel"></i> Luxury Hotels</h4>
+                                <p>Modern facilities with conference rooms, restaurants, and stunning views of the surrounding hills.</p>
+                            </div>
+                            <div class="exp-card">
+                                <h4><i class="fas fa-home"></i> Guest Houses</h4>
+                                <p>Comfortable, affordable accommodation near Kibeho Sanctuary and Nyungwe National Park.</p>
+                            </div>
+                            <div class="exp-card">
+                                <h4><i class="fas fa-bed"></i> Pilgrimage Lodges</h4>
+                                <p>Spiritual retreat centers designed for pilgrims seeking peaceful accommodation.</p>
+                            </div>
+                            <div class="exp-card">
+                                <h4><i class="fas fa-campground"></i> Eco-Lodges</h4>
+                                <p>Sustainable lodging options near Nyungwe forest for nature enthusiasts.</p>
+                            </div>
+                        </div>
+
+                        <h3>Dining & Restaurants</h3>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-utensils"></i> Authentic Rwandan cuisine featuring local specialties</li>
+                            <li><i class="fas fa-coffee"></i> Fresh Nyaruguru coffee and tea served daily</li>
+                            <li><i class="fas fa-globe"></i> International menu options for diverse tastes</li>
+                            <li><i class="fas fa-leaf"></i> Farm-to-table fresh ingredients from local farms</li>
+                        </ul>
+
+                        <div class="info-box">
+                            <h4><i class="fas fa-star"></i> Featured Facilities</h4>
+                            <p>Free Wi-Fi, conference rooms, airport transfers, tour arrangements, and multilingual staff available at major hotels.</p>
+                        </div>
+                    </div>
+                    <div class="content-image">
+                        <div class="image-placeholder" data-bg="images/hoteli.jfif"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEA INDUSTRY PAGE -->
+        <section id="tea-industry" class="page">
+            <div class="page-header">
+                <h1>Tea Industry & Production</h1>
+                <p>Premium Quality Tea from Nyaruguru's Highlands</p>
+            </div>
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-image">
+                        <div class="image-placeholder" data-bg="images/tea.jfif"></div>
+                    </div>
+                    <div class="content-text">
+                        <h2>Rwanda's Tea Production Hub</h2>
+                        <p>Nyaruguru is one of Rwanda's leading tea-producing districts, with vast plantations covering the rolling hills. Our high-altitude tea estates produce premium quality tea exported worldwide.</p>
+                        
+                        <h3>Tea Production Highlights</h3>
+                        <div class="attractions-list">
+                            <div class="attraction-item">
+                                <h4><i class="fas fa-industry"></i> Mata Tea Factory</h4>
+                                <p>State-of-the-art processing facility producing premium black and green tea for international markets.</p>
+                            </div>
+                            <div class="attraction-item">
+                                <h4><i class="fas fa-leaf"></i> Organic Cultivation</h4>
+                                <p>Sustainable farming practices ensuring high-quality, environmentally-friendly tea production.</p>
+                            </div>
+                            <div class="attraction-item">
+                                <h4><i class="fas fa-users"></i> Employment</h4>
+                                <p>Tea industry provides jobs for thousands of local families, supporting community development.</p>
+                            </div>
+                            <div class="attraction-item">
+                                <h4><i class="fas fa-globe-africa"></i> Export Markets</h4>
+                                <p>Nyaruguru tea is exported to Europe, Asia, and North America, recognized for its quality.</p>
+                            </div>
+                        </div>
+
+                        <h3>Investment Opportunities</h3>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> Tea processing and packaging facilities</li>
+                            <li><i class="fas fa-check"></i> Value-added tea products (flavored, organic, specialty)</li>
+                            <li><i class="fas fa-check"></i> Tea tourism and factory tours</li>
+                            <li><i class="fas fa-check"></i> Export and distribution partnerships</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="content-grid" style="margin-top: 3rem;">
+                    <div class="content-text">
+                        <h2>Tea Plantation Tours</h2>
+                        <p>Experience the journey from leaf to cup with guided tours of our tea estates. Walk through lush green plantations, observe the harvesting process, and learn about tea processing at our modern factories.</p>
+                        
+                        <div class="info-box">
+                            <h4><i class="fas fa-calendar-alt"></i> Tour Information</h4>
+                            <p>Tours available Monday-Saturday, 9 AM - 4 PM. Includes factory visit, tea tasting, and souvenir shop. Book in advance for groups.</p>
+                        </div>
+                    </div>
+                    <div class="content-image">
+                        <div class="image-placeholder" data-bg="images/tea2.jfif"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLAN YOUR TRIP PAGE -->
+        <section id="plan-trip" class="page">
+            <div class="page-header">
+                <h1>Plan Your Trip</h1>
+                <p>Everything You Need to Know</p>
+            </div>
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-image">
+                        <div class="image-placeholder" data-bg="images/e9.jpg"></div>
+                    </div>
+                    <div class="content-image">
+                        <div class="image-placeholder" data-bg="images/e9 (1).jpg"></div>
+                    </div>
+                </div>
+                <div style="margin-top: 2rem;">
+                    <h2 style="text-align: center; color: var(--primary); margin-bottom: 1rem;">Visit Kibeho Sanctuary</h2>
+                    <p style="text-align: center; color: var(--text-light); max-width: 800px; margin: 0 auto;">Experience the spiritual beauty of Kibeho, Africa's only Vatican-approved Marian apparition site. Plan your pilgrimage to this sacred destination in the heart of Rwanda.</p>
+                    <div style="text-align: center; margin-top: 2rem;">
+                        <button class="btn btn-primary" onclick="navigateTo('booking')"><i class="fas fa-calendar-check"></i> Book Your Stay Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ONLINE BOOKING SYSTEM PAGE -->
+        <section id="booking" class="page">
+            <div class="page-header">
+                <h1><i class="fas fa-calendar-check"></i> Online Booking System</h1>
+                <p>Reserve Hotels, Parking & Tours - Easy & Secure</p>
+            </div>
+            <div class="container">
+                <!-- Booking Tabs -->
+                <div class="booking-tabs">
+                    <button class="booking-tab active" onclick="switchBookingTab('hotel')">
+                        <i class="fas fa-hotel"></i> Hotels & Accommodation
+                    </button>
+                    <button class="booking-tab" onclick="switchBookingTab('parking')">
+                        <i class="fas fa-parking"></i> Parking Reservations
+                    </button>
+                    <button class="booking-tab" onclick="switchBookingTab('tours')">
+                        <i class="fas fa-map-marked-alt"></i> Guided Tours
+                    </button>
+                </div>
+
+                <!-- Hotel Booking Section -->
+                <div id="hotel-booking" class="booking-section active">
+                    <h2 class="section-title">Book Your Accommodation</h2>
+                    <div class="hotels-grid">
+                        <div class="hotel-card">
+                            <div class="hotel-image" data-bg="images/hoteli.jfif"></div>
+                            <div class="hotel-info">
+                                <div class="hotel-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>4.5/5</span>
+                                </div>
+                                <h3>Kibeho Sanctuary Hotel</h3>
+                                <p class="hotel-location"><i class="fas fa-map-marker-alt"></i> Kibeho, Nyaruguru</p>
+                                <ul class="hotel-amenities">
+                                    <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                                    <li><i class="fas fa-utensils"></i> Restaurant</li>
+                                    <li><i class="fas fa-parking"></i> Free Parking</li>
+                                    <li><i class="fas fa-concierge-bell"></i> Room Service</li>
+                                </ul>
+                                <div class="hotel-price">
+                                    <span class="price">$80</span>
+                                    <span class="per-night">/night</span>
+                                </div>
+                                <button class="btn btn-primary" onclick="openBookingModal('Kibeho Sanctuary Hotel', 80)">
+                                    <i class="fas fa-calendar-check"></i> Book Now
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="hotel-card">
+                            <div class="hotel-image" data-bg="images/e9.jpg"></div>
+                            <div class="hotel-info">
+                                <div class="hotel-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <span>4.0/5</span>
+                                </div>
+                                <h3>Nyungwe Forest Lodge</h3>
+                                <p class="hotel-location"><i class="fas fa-map-marker-alt"></i> Near Nyungwe Park</p>
+                                <ul class="hotel-amenities">
+                                    <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                                    <li><i class="fas fa-spa"></i> Spa Services</li>
+                                    <li><i class="fas fa-hiking"></i> Guided Tours</li>
+                                    <li><i class="fas fa-coffee"></i> Breakfast</li>
+                                </ul>
+                                <div class="hotel-price">
+                                    <span class="price">$120</span>
+                                    <span class="per-night">/night</span>
+                                </div>
+                                <button class="btn btn-primary" onclick="openBookingModal('Nyungwe Forest Lodge', 120)">
+                                    <i class="fas fa-calendar-check"></i> Book Now
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="hotel-card">
+                            <div class="hotel-image" data-bg="images/e9 (1).jpg"></div>
+                            <div class="hotel-info">
+                                <div class="hotel-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0/5</span>
+                                </div>
+                                <h3>Pilgrimage Retreat Center</h3>
+                                <p class="hotel-location"><i class="fas fa-map-marker-alt"></i> Kibeho Center</p>
+                                <ul class="hotel-amenities">
+                                    <li><i class="fas fa-pray"></i> Chapel Access</li>
+                                    <li><i class="fas fa-book"></i> Library</li>
+                                    <li><i class="fas fa-parking"></i> Parking</li>
+                                    <li><i class="fas fa-utensils"></i> Meals Included</li>
+                                </ul>
+                                <div class="hotel-price">
+                                    <span class="price">$60</span>
+                                    <span class="per-night">/night</span>
+                                </div>
+                                <button class="btn btn-primary" onclick="openBookingModal('Pilgrimage Retreat Center', 60)">
+                                    <i class="fas fa-calendar-check"></i> Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Parking Booking Section -->
+                <div id="parking-booking" class="booking-section">
+                    <h2 class="section-title">Reserve Your Parking Space</h2>
+                    <div class="parking-grid">
+                        <div class="parking-card">
+                            <div class="parking-icon"><i class="fas fa-church"></i></div>
+                            <h3>Kibeho Sanctuary Parking</h3>
+                            <p class="parking-location"><i class="fas fa-map-marker-alt"></i> Main Sanctuary Entrance</p>
+                            <div class="parking-features">
+                                <div class="feature"><i class="fas fa-shield-alt"></i> 24/7 Security</div>
+                                <div class="feature"><i class="fas fa-video"></i> CCTV Monitoring</div>
+                                <div class="feature"><i class="fas fa-car"></i> 200+ Spaces</div>
+                                <div class="feature"><i class="fas fa-bus"></i> Bus Parking Available</div>
+                            </div>
+                            <div class="parking-price">
+                                <span class="price">$5</span>
+                                <span class="per-day">/day</span>
+                            </div>
+                            <button class="btn btn-secondary" onclick="openParkingModal('Kibeho Sanctuary', 5)">
+                                <i class="fas fa-parking"></i> Reserve Spot
+                            </button>
+                        </div>
+
+                        <div class="parking-card">
+                            <div class="parking-icon"><i class="fas fa-tree"></i></div>
+                            <h3>Nyungwe Park Parking</h3>
+                            <p class="parking-location"><i class="fas fa-map-marker-alt"></i> Park Main Gate</p>
+                            <div class="parking-features">
+                                <div class="feature"><i class="fas fa-shield-alt"></i> Secure Area</div>
+                                <div class="feature"><i class="fas fa-leaf"></i> Eco-Friendly</div>
+                                <div class="feature"><i class="fas fa-car"></i> 150+ Spaces</div>
+                                <div class="feature"><i class="fas fa-info-circle"></i> Info Center</div>
+                            </div>
+                            <div class="parking-price">
+                                <span class="price">$8</span>
+                                <span class="per-day">/day</span>
+                            </div>
+                            <button class="btn btn-secondary" onclick="openParkingModal('Nyungwe Park', 8)">
+                                <i class="fas fa-parking"></i> Reserve Spot
+                            </button>
+                        </div>
+
+                        <div class="parking-card">
+                            <div class="parking-icon"><i class="fas fa-building"></i></div>
+                            <h3>District Center Parking</h3>
+                            <p class="parking-location"><i class="fas fa-map-marker-alt"></i> Nyaruguru Town Center</p>
+                            <div class="parking-features">
+                                <div class="feature"><i class="fas fa-clock"></i> 24/7 Access</div>
+                                <div class="feature"><i class="fas fa-video"></i> Monitored</div>
+                                <div class="feature"><i class="fas fa-car"></i> 100+ Spaces</div>
+                                <div class="feature"><i class="fas fa-shopping-bag"></i> Near Shops</div>
+                            </div>
+                            <div class="parking-price">
+                                <span class="price">$3</span>
+                                <span class="per-day">/day</span>
+                            </div>
+                            <button class="btn btn-secondary" onclick="openParkingModal('District Center', 3)">
+                                <i class="fas fa-parking"></i> Reserve Spot
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tours Booking Section -->
+                <div id="tours-booking" class="booking-section">
+                    <h2 class="section-title">Book Guided Tours</h2>
+                    <div class="tours-grid">
+                        <div class="tour-card">
+                            <div class="tour-image" data-bg="images/e9.jpg"></div>
+                            <div class="tour-badge">Popular</div>
+                            <div class="tour-info">
+                                <h3>Kibeho Spiritual Pilgrimage</h3>
+                                <p class="tour-duration"><i class="fas fa-clock"></i> Full Day (8 hours)</p>
+                                <p class="tour-description">Visit the sacred apparition site, attend mass, and explore the sanctuary with an expert guide.</p>
+                                <div class="tour-includes">
+                                    <h4>Includes:</h4>
+                                    <ul>
+                                        <li><i class="fas fa-check"></i> Professional Guide</li>
+                                        <li><i class="fas fa-check"></i> Transportation</li>
+                                        <li><i class="fas fa-check"></i> Lunch</li>
+                                        <li><i class="fas fa-check"></i> Entry Fees</li>
+                                    </ul>
+                                </div>
+                                <div class="tour-price">
+                                    <span class="price">$50</span>
+                                    <span class="per-person">/person</span>
+                                </div>
+                                <button class="btn btn-primary" onclick="openTourModal('Kibeho Spiritual Pilgrimage', 50)">
+                                    <i class="fas fa-ticket-alt"></i> Book Tour
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="tour-card">
+                            <div class="tour-image" data-bg="images/images (2).jfif"></div>
+                            <div class="tour-badge">Adventure</div>
+                            <div class="tour-info">
+                                <h3>Nyungwe Canopy Walk & Chimpanzee Trek</h3>
+                                <p class="tour-duration"><i class="fas fa-clock"></i> Full Day (10 hours)</p>
+                                <p class="tour-description">Experience the thrilling canopy walk and trek to see chimpanzees in their natural habitat.</p>
+                                <div class="tour-includes">
+                                    <h4>Includes:</h4>
+                                    <ul>
+                                        <li><i class="fas fa-check"></i> Expert Ranger</li>
+                                        <li><i class="fas fa-check"></i> Park Permits</li>
+                                        <li><i class="fas fa-check"></i> Packed Lunch</li>
+                                        <li><i class="fas fa-check"></i> Transport</li>
+                                    </ul>
+                                </div>
+                                <div class="tour-price">
+                                    <span class="price">$150</span>
+                                    <span class="per-person">/person</span>
+                                </div>
+                                <button class="btn btn-primary" onclick="openTourModal('Nyungwe Canopy Walk', 150)">
+                                    <i class="fas fa-ticket-alt"></i> Book Tour
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="tour-card">
+                            <div class="tour-image" data-bg="images/tea.jfif"></div>
+                            <div class="tour-badge">Cultural</div>
+                            <div class="tour-info">
+                                <h3>Tea Plantation & Cultural Experience</h3>
+                                <p class="tour-duration"><i class="fas fa-clock"></i> Half Day (4 hours)</p>
+                                <p class="tour-description">Tour tea estates, learn about processing, enjoy tea tasting, and experience local culture.</p>
+                                <div class="tour-includes">
+                                    <h4>Includes:</h4>
+                                    <ul>
+                                        <li><i class="fas fa-check"></i> Factory Tour</li>
+                                        <li><i class="fas fa-check"></i> Tea Tasting</li>
+                                        <li><i class="fas fa-check"></i> Cultural Dance</li>
+                                        <li><i class="fas fa-check"></i> Snacks</li>
+                                    </ul>
+                                </div>
+                                <div class="tour-price">
+                                    <span class="price">$35</span>
+                                    <span class="per-person">/person</span>
+                                </div>
+                                <button class="btn btn-primary" onclick="openTourModal('Tea Plantation Tour', 35)">
+                                    <i class="fas fa-ticket-alt"></i> Book Tour
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY INVEST PAGE -->
+        <section id="why-invest" class="page">
+            <div class="page-header">
+                <h1>Why Invest in Nyaruguru?</h1>
+                <p>Strategic Location, Abundant Opportunities</p>
+            </div>
+            <div class="container">
+                <div class="investment-grid">
+                    <div class="investment-card">
+                        <h3><i class="fas fa-map-pin"></i> Strategic Location</h3>
+                        <p>Positioned between Burundi and DRC with excellent road infrastructure connecting to major markets.</p>
+                    </div>
+                    <div class="investment-card">
+                        <h3><i class="fas fa-leaf"></i> Agricultural Hub</h3>
+                        <p>Ideal climate for tea, coffee, and other high-value crops with established export networks.</p>
+                    </div>
+                    <div class="investment-card">
+                        <h3><i class="fas fa-users"></i> Skilled Workforce</h3>
+                        <p>Educated, hardworking population with experience in agriculture and hospitality.</p>
+                    </div>
+                    <div class="investment-card">
+                        <h3><i class="fas fa-chart-line"></i> Growth Potential</h3>
+                        <p>Rapidly developing tourism and agricultural sectors with government support.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- OPPORTUNITIES PAGE -->
+        <section id="opportunities" class="page">
+            <div class="page-header">
+                <h1>Key Investment Opportunities</h1>
+                <p>Agriculture, Hospitality & Infrastructure</p>
+            </div>
+            <div class="container">
+                <div class="opportunities-grid">
+                    <div class="opp-card">
+                        <div class="opp-icon"><i class="fas fa-wheat"></i></div>
+                        <h3>Agriculture</h3>
+                        <ul>
+                            <li>Tea production and processing</li>
+                            <li>Coffee farming and export</li>
+                            <li>Organic farming initiatives</li>
+                        </ul>
+                    </div>
+                    <div class="opp-card">
+                        <div class="opp-icon"><i class="fas fa-bed"></i></div>
+                        <h3>Hospitality</h3>
+                        <ul>
+                            <li>Hotel and resort development</li>
+                            <li>Tourism services and guides</li>
+                            <li>Restaurant and catering</li>
+                        </ul>
+                    </div>
+                    <div class="opp-card">
+                        <div class="opp-icon"><i class="fas fa-building"></i></div>
+                        <h3>Infrastructure</h3>
+                        <ul>
+                            <li>Road and transport development</li>
+                            <li>Water and electricity projects</li>
+                            <li>Technology and digital services</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW TO INVEST PAGE -->
+        <section id="how-invest" class="page">
+            <div class="page-header">
+                <h1>How to Invest</h1>
+                <p>Step-by-Step Guide</p>
+            </div>
+            <div class="container">
+                <div class="steps-container">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Research Opportunities</h3>
+                        <p>Explore our investment opportunities and identify sectors that match your interests.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Contact Investment Office</h3>
+                        <p>Reach out to our investment team for detailed information and feasibility studies.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>Submit Proposal</h3>
+                        <p>Prepare and submit your investment proposal with business plan and financial projections.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h3>Get Approval</h3>
+                        <p>Work with district authorities to secure necessary permits and approvals.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">5</div>
+                        <h3>Implement Project</h3>
+                        <p>Begin your investment with full support from the district government.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEADERSHIP PAGE -->
+        <section id="leadership" class="page">
+            <div class="page-header">
+                <h1>District Leadership</h1>
+                <p>Meet Our Government Officials</p>
+            </div>
+            <div class="container">
+                <div class="leadership-grid">
+                    <div class="leader-card">
+                        <div class="leader-image" data-bg="images/e9.jpg"></div>
+                        <h3>District Mayor</h3>
+                        <p>Hon. [Mayor Name]</p>
+                        <p class="leader-role">Chief Executive Officer</p>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-image" data-bg="images/e9 (1).jpg"></div>
+                        <h3>Vice Mayor</h3>
+                        <p>Hon. [Vice Mayor Name]</p>
+                        <p class="leader-role">Deputy Chief Executive</p>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-image" data-bg="images/download (2).jfif"></div>
+                        <h3>Finance Director</h3>
+                        <p>Mr./Ms. [Finance Director]</p>
+                        <p class="leader-role">Financial Management</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES PAGE -->
+        <section id="services" class="page">
+            <div class="page-header">
+                <h1>Services & Sectors</h1>
+                <p>14 Administrative Sectors</p>
+            </div>
+            <div class="container">
+                <div class="sectors-grid">
+                    <div class="sector-card"><h4><i class="fas fa-home"></i> Sector 1</h4><p>Local administration, permits, and citizen services</p></div>
+                    <div class="sector-card"><h4><i class="fas fa-home"></i> Sector 2</h4><p>Local administration, permits, and citizen services</p></div>
+                    <div class="sector-card"><h4><i class="fas fa-home"></i> Sector 3</h4><p>Local administration, permits, and citizen services</p></div>
+                    <div class="sector-card"><h4><i class="fas fa-home"></i> Sector 4</h4><p>Local administration, permits, and citizen services</p></div>
+                    <div class="sector-card"><h4><i class="fas fa-home"></i> Sector 5</h4><p>Local administration, permits, and citizen services</p></div>
+                    <div class="sector-card"><h4><i class="fas fa-home"></i> Sector 6</h4><p>Local administration, permits, and citizen services</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWS PAGE -->
+        <section id="news" class="page">
+            <div class="page-header">
+                <h1>News & Announcements</h1>
+                <p>Latest Updates from Nyaruguru</p>
+            </div>
+            <div class="container">
+                <div class="news-grid">
+                    <article class="news-card">
+                        <div class="news-date">Oct 29, 2025</div>
+                        <h3>New Tourism Initiative Launched</h3>
+                        <p>Nyaruguru District announces new tourism development program to boost visitor numbers and create local employment.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-date">Oct 25, 2025</div>
+                        <h3>Agricultural Export Records</h3>
+                        <p>Tea and coffee exports reach record levels, boosting district economy and creating new opportunities.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-date">Oct 20, 2025</div>
+                        <h3>Infrastructure Development Update</h3>
+                        <p>Road improvements and utility upgrades continue across the district to support economic growth.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOCUMENTS PAGE -->
+        <section id="documents" class="page">
+            <div class="page-header">
+                <h1>Documents & Tenders</h1>
+                <p>Official Documents and Business Opportunities</p>
+            </div>
+            <div class="container">
+                <div class="documents-grid">
+                    <div class="doc-card">
+                        <h4><i class="fas fa-file-pdf"></i> District Strategic Plan</h4>
+                        <p>5-year development strategy and vision document</p>
+                        <a href="#" class="download-btn">Download PDF</a>
+                    </div>
+                    <div class="doc-card">
+                        <h4><i class="fas fa-file-pdf"></i> Investment Guidelines</h4>
+                        <p>Complete guidelines for foreign and domestic investors</p>
+                        <a href="#" class="download-btn">Download PDF</a>
+                    </div>
+                    <div class="doc-card">
+                        <h4><i class="fas fa-file-pdf"></i> Current Tenders</h4>
+                        <p>Open business opportunities and procurement notices</p>
+                        <a href="#" class="download-btn">View Tenders</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION DEVELOPMENT PAGE -->
+        <section id="education" class="page">
+            <div class="page-header">
+                <h1><i class="fas fa-graduation-cap"></i> Education Development</h1>
+                <p>Building Rwanda's Future Through Quality Education</p>
+            </div>
+            <div class="container">
+                <div class="education-stats">
+                    <div class="edu-stat-card">
+                        <div class="edu-stat-icon"><i class="fas fa-school"></i></div>
+                        <div class="edu-stat-number" data-target="85">85+</div>
+                        <p>Primary Schools</p>
+                    </div>
+                    <div class="edu-stat-card">
+                        <div class="edu-stat-icon"><i class="fas fa-university"></i></div>
+                        <div class="edu-stat-number" data-target="28">28+</div>
+                        <p>Secondary Schools</p>
+                    </div>
+                    <div class="edu-stat-card">
+                        <div class="edu-stat-icon"><i class="fas fa-user-graduate"></i></div>
+                        <div class="edu-stat-number" data-target="45000">45,000+</div>
+                        <p>Students Enrolled</p>
+                    </div>
+                    <div class="edu-stat-card">
+                        <div class="edu-stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <div class="edu-stat-number" data-target="1200">1,200+</div>
+                        <p>Qualified Teachers</p>
+                    </div>
+                </div>
+
+                <div class="content-grid" style="margin-top: 3rem;">
+                    <div class="content-text">
+                        <h2>Educational Excellence</h2>
+                        <p>Nyaruguru District is committed to providing world-class education to all children. Our comprehensive education system focuses on academic excellence, practical skills, and character development.</p>
+                        
+                        <h3>Key Achievements</h3>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> 98% primary school enrollment rate</li>
+                            <li><i class="fas fa-check"></i> Modern computer labs in 45+ schools</li>
+                            <li><i class="fas fa-check"></i> Science & technology programs</li>
+                            <li><i class="fas fa-check"></i> Free school meals program</li>
+                            <li><i class="fas fa-check"></i> Scholarship programs for excellence</li>
+                            <li><i class="fas fa-check"></i> Teacher training & development</li>
+                        </ul>
+
+                        <div class="info-box">
+                            <h4><i class="fas fa-trophy"></i> National Recognition</h4>
+                            <p>Nyaruguru schools consistently rank among the top performers in national examinations, with several schools achieving 100% pass rates.</p>
+                        </div>
+                    </div>
+                    <div class="content-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 4rem;">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="section-title" style="margin-top: 3rem;">Educational Programs</h2>
+                <div class="programs-grid">
+                    <div class="program-card">
+                        <div class="program-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>ICT & Digital Literacy</h3>
+                        <p>Modern computer labs and digital learning platforms in schools across the district.</p>
+                        <ul>
+                            <li>Computer science curriculum</li>
+                            <li>Coding & programming classes</li>
+                            <li>Internet connectivity</li>
+                            <li>Digital learning resources</li>
+                        </ul>
+                    </div>
+
+                    <div class="program-card">
+                        <div class="program-icon"><i class="fas fa-flask"></i></div>
+                        <h3>STEM Education</h3>
+                        <p>Science, Technology, Engineering, and Mathematics programs to prepare students for the future.</p>
+                        <ul>
+                            <li>Modern science laboratories</li>
+                            <li>Mathematics excellence programs</li>
+                            <li>Engineering clubs</li>
+                            <li>Science competitions</li>
+                        </ul>
+                    </div>
+
+                    <div class="program-card">
+                        <div class="program-icon"><i class="fas fa-language"></i></div>
+                        <h3>Language Programs</h3>
+                        <p>Multilingual education in Kinyarwanda, English, French, and Swahili.</p>
+                        <ul>
+                            <li>English language immersion</li>
+                            <li>French language courses</li>
+                            <li>Swahili for regional trade</li>
+                            <li>Cultural exchange programs</li>
+                        </ul>
+                    </div>
+
+                    <div class="program-card">
+                        <div class="program-icon"><i class="fas fa-hands-helping"></i></div>
+                        <h3>Vocational Training</h3>
+                        <p>Practical skills training for students pursuing technical careers.</p>
+                        <ul>
+                            <li>Agriculture & farming</li>
+                            <li>Carpentry & construction</li>
+                            <li>Hospitality & tourism</li>
+                            <li>Business & entrepreneurship</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="development-projects">
+                    <h2 class="section-title">Ongoing Development Projects</h2>
+                    <div class="projects-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>New Secondary School Construction</h4>
+                                <p class="timeline-date">Completion: December 2025</p>
+                                <p>State-of-the-art secondary school with capacity for 1,000 students, including science labs, computer rooms, and sports facilities.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Teacher Training Center</h4>
+                                <p class="timeline-date">Completion: June 2026</p>
+                                <p>Professional development center for continuous teacher training in modern pedagogy and technology integration.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Digital Library Network</h4>
+                                <p class="timeline-date">Completion: March 2026</p>
+                                <p>Connected digital libraries in all schools providing access to thousands of e-books and online resources.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HEALTHCARE DEVELOPMENT PAGE -->
+        <section id="healthcare" class="page">
+            <div class="page-header">
+                <h1><i class="fas fa-hospital"></i> Healthcare & Medical Services</h1>
+                <p>Quality Healthcare for All Citizens</p>
+            </div>
+            <div class="container">
+                <div class="healthcare-stats">
+                    <div class="health-stat-card">
+                        <div class="health-stat-icon"><i class="fas fa-hospital-alt"></i></div>
+                        <div class="health-stat-number" data-target="2">2</div>
+                        <p>District Hospitals</p>
+                    </div>
+                    <div class="health-stat-card">
+                        <div class="health-stat-icon"><i class="fas fa-clinic-medical"></i></div>
+                        <div class="health-stat-number" data-target="18">18</div>
+                        <p>Health Centers</p>
+                    </div>
+                    <div class="health-stat-card">
+                        <div class="health-stat-icon"><i class="fas fa-user-md"></i></div>
+                        <div class="health-stat-number" data-target="250">250+</div>
+                        <p>Medical Professionals</p>
+                    </div>
+                    <div class="health-stat-card">
+                        <div class="health-stat-icon"><i class="fas fa-heartbeat"></i></div>
+                        <div class="health-stat-number" data-target="95">95%</div>
+                        <p>Health Insurance Coverage</p>
+                    </div>
+                </div>
+
+                <div class="content-grid" style="margin-top: 3rem;">
+                    <div class="content-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #e63946 0%, #ff6b6b 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 4rem;">
+                            <i class="fas fa-hospital"></i>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h2>Modern Healthcare Facilities</h2>
+                        <p>Nyaruguru District provides comprehensive healthcare services through a network of modern hospitals and health centers, ensuring every citizen has access to quality medical care.</p>
+                        
+                        <h3>Healthcare Services</h3>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> 24/7 Emergency services</li>
+                            <li><i class="fas fa-check"></i> Maternity & child health</li>
+                            <li><i class="fas fa-check"></i> Surgery & specialized care</li>
+                            <li><i class="fas fa-check"></i> Laboratory & diagnostics</li>
+                            <li><i class="fas fa-check"></i> Pharmacy services</li>
+                            <li><i class="fas fa-check"></i> Vaccination programs</li>
+                            <li><i class="fas fa-check"></i> HIV/AIDS treatment</li>
+                            <li><i class="fas fa-check"></i> Mental health services</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h2 class="section-title" style="margin-top: 3rem;">Major Healthcare Facilities</h2>
+                <div class="hospitals-grid">
+                    <div class="hospital-card">
+                        <div class="hospital-header">
+                            <div class="hospital-icon"><i class="fas fa-hospital"></i></div>
+                            <h3>Kibeho District Hospital</h3>
+                        </div>
+                        <p class="hospital-location"><i class="fas fa-map-marker-alt"></i> Kibeho Sector, Nyaruguru</p>
+                        <div class="hospital-details">
+                            <h4>Departments & Services:</h4>
+                            <div class="services-grid">
+                                <div class="service-item"><i class="fas fa-stethoscope"></i> General Medicine</div>
+                                <div class="service-item"><i class="fas fa-baby"></i> Maternity Ward</div>
+                                <div class="service-item"><i class="fas fa-x-ray"></i> Radiology</div>
+                                <div class="service-item"><i class="fas fa-syringe"></i> Surgery</div>
+                                <div class="service-item"><i class="fas fa-microscope"></i> Laboratory</div>
+                                <div class="service-item"><i class="fas fa-ambulance"></i> Emergency Care</div>
+                            </div>
+                            <div class="hospital-info">
+                                <p><strong>Capacity:</strong> 120 beds</p>
+                                <p><strong>Staff:</strong> 80+ medical professionals</p>
+                                <p><strong>Contact:</strong> +250 788 XXX XXX</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hospital-card">
+                        <div class="hospital-header">
+                            <div class="hospital-icon"><i class="fas fa-hospital"></i></div>
+                            <h3>Nyaruguru Central Hospital</h3>
+                        </div>
+                        <p class="hospital-location"><i class="fas fa-map-marker-alt"></i> Nyaruguru Town Center</p>
+                        <div class="hospital-details">
+                            <h4>Departments & Services:</h4>
+                            <div class="services-grid">
+                                <div class="service-item"><i class="fas fa-heartbeat"></i> Cardiology</div>
+                                <div class="service-item"><i class="fas fa-child"></i> Pediatrics</div>
+                                <div class="service-item"><i class="fas fa-tooth"></i> Dental Care</div>
+                                <div class="service-item"><i class="fas fa-eye"></i> Ophthalmology</div>
+                                <div class="service-item"><i class="fas fa-pills"></i> Pharmacy</div>
+                                <div class="service-item"><i class="fas fa-user-nurse"></i> Nursing Care</div>
+                            </div>
+                            <div class="hospital-info">
+                                <p><strong>Capacity:</strong> 150 beds</p>
+                                <p><strong>Staff:</strong> 100+ medical professionals</p>
+                                <p><strong>Contact:</strong> +250 788 XXX XXX</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="section-title" style="margin-top: 3rem;">Health Programs & Initiatives</h2>
+                <div class="health-programs-grid">
+                    <div class="health-program-card">
+                        <div class="program-icon"><i class="fas fa-baby-carriage"></i></div>
+                        <h3>Maternal & Child Health</h3>
+                        <p>Comprehensive care for mothers and children including prenatal care, safe delivery, and postnatal support.</p>
+                        <div class="program-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">98%</span>
+                                <span class="stat-label">Facility Deliveries</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">99%</span>
+                                <span class="stat-label">Child Vaccination</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="health-program-card">
+                        <div class="program-icon"><i class="fas fa-shield-virus"></i></div>
+                        <h3>Disease Prevention</h3>
+                        <p>Active programs for malaria prevention, HIV/AIDS treatment, tuberculosis control, and COVID-19 management.</p>
+                        <div class="program-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">85%</span>
+                                <span class="stat-label">Malaria Reduction</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">100%</span>
+                                <span class="stat-label">HIV Treatment Access</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="health-program-card">
+                        <div class="program-icon"><i class="fas fa-brain"></i></div>
+                        <h3>Mental Health Services</h3>
+                        <p>Counseling, therapy, and psychiatric care for mental health and trauma recovery support.</p>
+                        <div class="program-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">5,000+</span>
+                                <span class="stat-label">Patients Served</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">24/7</span>
+                                <span class="stat-label">Crisis Hotline</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="health-program-card">
+                        <div class="program-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Mobile Health Clinics</h3>
+                        <p>Bringing healthcare to remote areas through mobile clinics and community health workers.</p>
+                        <div class="program-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">14</span>
+                                <span class="stat-label">Sectors Covered</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">Weekly</span>
+                                <span class="stat-label">Visits</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="development-projects">
+                    <h2 class="section-title">Healthcare Development Projects</h2>
+                    <div class="projects-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>New Specialized Medical Center</h4>
+                                <p class="timeline-date">Completion: September 2026</p>
+                                <p>Advanced medical center with specialized departments for cancer treatment, cardiac care, and advanced surgery. Investment: $5 million.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Telemedicine Network</h4>
+                                <p class="timeline-date">Launch: January 2026</p>
+                                <p>Digital health platform connecting all health centers for remote consultations and specialist access.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Medical Equipment Upgrade</h4>
+                                <p class="timeline-date">Ongoing through 2026</p>
+                                <p>Modern diagnostic equipment including MRI, CT scan, ultrasound machines, and laboratory equipment.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT PAGE -->
+        <section id="about" class="page">
+            <div class="page-header">
+                <h1>About Nyaruguru District</h1>
+                <p>History, Geography & Vision</p>
+            </div>
+            <div class="container">
+                <div class="about-content">
+                    <h2>Our District</h2>
+                    <p>Nyaruguru District, located in the southwestern region of Rwanda, is a place of profound spiritual significance and natural beauty. Home to Kibeho, Africa's only Vatican-approved Marian apparition site, and bordered by the pristine Nyungwe National Park, Nyaruguru represents the perfect blend of spiritual heritage and environmental conservation.</p>
+                    <h3>Vision</h3>
+                    <p>To be a leading destination for spiritual pilgrimage and sustainable eco-tourism while fostering economic development through agriculture and hospitality.</p>
+                    <h3>Mission</h3>
+                    <p>To promote spiritual growth, preserve natural resources, create employment opportunities, and improve the quality of life for all residents of Nyaruguru District.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT PAGE -->
+        <section id="contact" class="page">
+            <div class="page-header">
+                <h1>Contact Us</h1>
+                <p>Get in Touch with Nyaruguru District</p>
+            </div>
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>0784010076</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@nyaruguru.gov.rw</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Nyaruguru District Office, Kibeho, Rwanda</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" placeholder="Subject" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Nyaruguru District</h4>
+                    <p>The Sacred Heart of Rwanda's Nature</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a onclick="navigateTo('home')">Home</a></li>
+                        <li><a onclick="navigateTo('visit')">Visit</a></li>
+                        <li><a onclick="navigateTo('invest')">Invest</a></li>
+                        <li><a onclick="navigateTo('government')">Government</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Nyaruguru District. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('bookingModal')">&times;</span>
+            <h2><i class="fas fa-calendar-check"></i> Complete Your Booking</h2>
+            <form id="bookingForm" class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" required placeholder="john@example.com">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" required placeholder="+250 788 XXX XXX">
+                    </div>
+                    <div class="form-group">
+                        <label>Country</label>
+                        <input type="text" placeholder="Your Country">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Check-in Date *</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Check-out Date *</label>
+                        <input type="date" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Number of Guests *</label>
+                        <input type="number" required min="1" value="1">
+                    </div>
+                    <div class="form-group">
+                        <label>Room Type</label>
+                        <select>
+                            <option>Standard Room</option>
+                            <option>Deluxe Room</option>
+                            <option>Suite</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Special Requests</label>
+                    <textarea rows="3" placeholder="Any special requirements..."></textarea>
+                </div>
+                <div class="booking-summary">
+                    <h3>Booking Summary</h3>
+                    <div class="summary-item">
+                        <span>Property:</span>
+                        <span id="modalPropertyName">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Price per night:</span>
+                        <span id="modalPrice">$0</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span>Total:</span>
+                        <span id="modalTotal">$0</span>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">
+                    <i class="fas fa-check-circle"></i> Confirm Booking
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Parking Modal -->
+    <div id="parkingModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('parkingModal')">&times;</span>
+            <h2><i class="fas fa-parking"></i> Reserve Parking Space</h2>
+            <form id="parkingForm" class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" required placeholder="+250 788 XXX XXX">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Vehicle Type *</label>
+                        <select required>
+                            <option value="">Select Type</option>
+                            <option>Car</option>
+                            <option>SUV/4x4</option>
+                            <option>Van/Minibus</option>
+                            <option>Bus</option>
+                            <option>Motorcycle</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>License Plate</label>
+                        <input type="text" placeholder="RAD 123 A">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Arrival Date *</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Departure Date *</label>
+                        <input type="date" required>
+                    </div>
+                </div>
+                <div class="booking-summary">
+                    <h3>Parking Summary</h3>
+                    <div class="summary-item">
+                        <span>Location:</span>
+                        <span id="modalParkingName">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Price per day:</span>
+                        <span id="modalParkingPrice">$0</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span>Total:</span>
+                        <span id="modalParkingTotal">$0</span>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-secondary btn-block">
+                    <i class="fas fa-check-circle"></i> Confirm Reservation
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Tour Modal -->
+    <div id="tourModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('tourModal')">&times;</span>
+            <h2><i class="fas fa-ticket-alt"></i> Book Your Tour</h2>
+            <form id="tourForm" class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" required placeholder="john@example.com">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" required placeholder="+250 788 XXX XXX">
+                    </div>
+                    <div class="form-group">
+                        <label>Number of People *</label>
+                        <input type="number" required min="1" value="1">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Preferred Date *</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Special Requirements</label>
+                    <textarea rows="3" placeholder="Dietary restrictions, accessibility needs, etc..."></textarea>
+                </div>
+                <div class="booking-summary">
+                    <h3>Tour Summary</h3>
+                    <div class="summary-item">
+                        <span>Tour:</span>
+                        <span id="modalTourName">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Price per person:</span>
+                        <span id="modalTourPrice">$0</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span>Total:</span>
+                        <span id="modalTourTotal">$0</span>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">
+                    <i class="fas fa-check-circle"></i> Book Tour
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Live Chat Widget -->
+    <div id="chatWidget" class="chat-widget">
+        <div class="chat-header" onclick="toggleChat()">
+            <i class="fas fa-comments"></i>
+            <span>Live Chat</span>
+            <span class="chat-badge">1</span>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="chat-messages" id="chatMessages">
+                <div class="chat-message bot">
+                    <div class="message-avatar"><i class="fas fa-robot"></i></div>
+                    <div class="message-content">
+                        <p>Hello! Welcome to Nyaruguru District. How can I help you today?</p>
+                        <div class="quick-replies">
+                            <button onclick="sendQuickReply('Book a hotel')">Book a hotel</button>
+                            <button onclick="sendQuickReply('Tour information')">Tour info</button>
+                            <button onclick="sendQuickReply('Contact us')">Contact us</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Type your message...">
+                <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Search Overlay -->
+    <div id="searchOverlay" class="search-overlay">
+        <div class="search-container">
+            <span class="search-close" onclick="closeSearch()">&times;</span>
+            <h2><i class="fas fa-search"></i> Search Nyaruguru</h2>
+            <input type="text" id="searchInput" placeholder="Search for hotels, tours, services..." onkeyup="performSearch()">
+            <div id="searchResults" class="search-results"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
